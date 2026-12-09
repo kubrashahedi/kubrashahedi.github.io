@@ -113,12 +113,11 @@
       <div class="item">
         <div class="item-head"><strong>MEM-C Seed AI Fellow</strong><span class="when">Autumn 2026 – Winter 2027</span></div>
         <p class="sub">University of Washington &amp; Pacific Northwest National Laboratory (PNNL)</p>
-        <p>Six-month funded fellowship extending SciLink, an LLM-powered scientific AI framework, with mentorship from its original PNNL developers.</p>
+        <p>Six-month funded fellowship extending SciLink, an LLM-powered scientific agent framework, mentored by Maxim Ziatdinov and Sarah Allec (PNNL). Code: <a href="https://github.com/kubrashahedi/SciLink-high-fidelity-bandgap">SciLink-high-fidelity-bandgap</a> · <a href="https://github.com/kubrashahedi/SciLink-high-fidelity-bandgap/blob/main/RESULTS.md">results</a></p>
         <ul class="points">
-          <li>Develop domain-specific agent skills for rare-earth materials and simulation-input generation.</li>
-          <li>Build a multi-fidelity model predicting high-fidelity band gaps of metal–organic frameworks (MOFs) from low-cost calculations, reducing mean absolute error by ~50% relative to a linear baseline.</li>
-          <li>Implement uncertainty calibration and out-of-domain abstention, achieving 90–100% empirical coverage for 90% prediction intervals.</li>
-          <li>Design task-specific literature and documentation retrieval with caching to reduce token consumption.</li>
+          <li>Build a model predicting high-accuracy (HSE06) band gaps of metal–organic frameworks (MOFs) from low-cost PBE calculations: 0.21 eV mean absolute error on unseen chemical formulas vs. 0.45 eV for a linear baseline; 0.13 eV on rare-earth (Yb) MOFs absent from training.</li>
+          <li>Add per-metal, spin-aware 90% error bars (Ni coverage 49% → 86%) and out-of-domain refusal.</li>
+          <li>Develop agent skills for rare-earth and magnetic materials and reference-calculation planning, with a new app tab and 49 automated tests.</li>
         </ul>
       </div>
       <div class="item">
